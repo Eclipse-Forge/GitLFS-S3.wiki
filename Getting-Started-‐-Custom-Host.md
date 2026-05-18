@@ -21,7 +21,7 @@ npm install
 ---
 
 ## Environment Variables
-Configure your environment variables according to your deployment. Read more about what is needed in [Configuration & .env](./Configuration & .env)
+Configure your environment variables according to your deployment. Read more about what is needed in [Configuration & .env](./Configuration-&-.env)
 
 ## Running the Server
 
