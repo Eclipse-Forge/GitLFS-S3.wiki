@@ -10,6 +10,9 @@ GitLFS‑S3 is compatible with any S3-compatible provider.
 - DigitalOcean Spaces
 - Cloudflare R2
 
+### NodeJS Version
+> Requires Node.JS 18 LTS or newer
+
 ---
 
 ## Limitations
