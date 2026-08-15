@@ -8,8 +8,8 @@ GitLFS‑S3 is a lightweight, stateless Git LFS “basic” transfer adapter tha
 
 ## Documentation Index
 
-- [Getting Started on Custom Host](./Getting-Started---Custom-Host)
-- [Getting Started on Render.com](./Getting-Started---Render.com)
+- [Getting Started on Custom Host](https://github.com/Eclipse-Forge/GitLFS-S3/wiki/Getting-Started-%E2%80%90-Custom-Host)
+- [Getting Started on Render.com](https://github.com/Eclipse-Forge/GitLFS-S3/wiki/Getting-Started-%E2%80%90-Render.com)
 - [Configuration & Environment Variables](./Configuration-&-.env)
 - [Deployment Guides](./Deployment-Guides)
 - [How It Works (Architecture)](./How-it-Works)
